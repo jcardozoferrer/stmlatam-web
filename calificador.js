@@ -98,8 +98,8 @@
 
   function calificado() {
     var t = val('tipo_empresa'), p = checked('problemas').filter(function (x) { return x !== 'Otro'; });
-    if (t === 'Multinacional o gran empresa')
-      return DECISOR_MULTI.indexOf(val('cargo_nivel')) > -1 && val('area') && val('area') !== 'Otra área' && p.length > 0;
+    /* Multinacional o +500 empleados: siempre calificado (el primer contacto suele ser una asistente que cotiza para su jefe) */
+    if (t === 'Multinacional o gran empresa' || val('empleados') === 'Más de 500' || val('empleados') === 'Más de 1.000') return true;
     if (t === 'Pyme grande o mediana')
       return /dueño|decisión/.test(val('rol_pyme')) && val('empleados') && val('empleados') !== 'Menos de 50' && p.length > 0;
     return false;
