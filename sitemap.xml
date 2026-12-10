@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://stmlatam.com/</loc><lastmod>2026-11-17</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://stmlatam.com/</loc><lastmod>2026-12-10</lastmod><image:image><image:loc>https://stmlatam.com/fotos/julio-cardozo-ferrer-presentacion-enfoque-360.jpg</image:loc></image:image><image:image><image:loc>https://stmlatam.com/fotos/julio-cardozo-ferrer-workshop-equipo-comercial.jpg</image:loc></image:image><image:image><image:loc>https://stmlatam.com/fotos/julio-cardozo-ferrer-workshop-piloto.jpg</image:loc></image:image><image:image><image:loc>https://stmlatam.com/fotos/julio-cardozo-ferrer-equipo-stm-latam.jpg</image:loc></image:image><image:image><image:loc>https://stmlatam.com/campo/stm-hero-workshop-directorio.jpg</image:loc></image:image><image:image><image:loc>https://stmlatam.com/campo/stm-workshop-presentacion.jpg</image:loc></image:image><image:image><image:loc>https://stmlatam.com/campo/stm-sesion-direccion-comercial.jpg</image:loc></image:image></url>
+  <url><loc>https://stmlatam.com/clinica-de-ventas/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority><image:image><image:loc>https://stmlatam.com/fotos/julio-cardozo-ferrer-presentacion-enfoque-360.jpg</image:loc></image:image><image:image><image:loc>https://stmlatam.com/campo/stm-hero-workshop-directorio.jpg</image:loc></image:image><image:image><image:loc>https://stmlatam.com/campo/stm-workshop-presentacion.jpg</image:loc></image:image><image:image><image:loc>https://stmlatam.com/campo/stm-workshop-sala.jpg</image:loc></image:image></url>
   <url><loc>https://stmlatam.com/privacidad.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://stmlatam.com/clinica-de-ventas/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
 </urlset>
